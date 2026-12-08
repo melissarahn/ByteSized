@@ -93,6 +93,22 @@ The scene graph demonstrates how JavaFX layout containers and interface controls
 
 <img width="8192" height="1317" alt="ByteSized - Final JavaFX Scene Graph-2026-12-07-024141" src="https://github.com/user-attachments/assets/ba213dd1-0fb0-419f-9629-c85a62615aa6" />
 
+# 7. System Requirements
+The following software is required or recommended to run ByteSized:
+
+| Requirement | Specification |
+| --- | --- |
+| Operating System | Windows, macOS, or Linux |
+| Java Development Kit (JDK) | Java 17 or newer (Java 21 recommended) |
+| JavaFX | Version 21.0.9 |
+| Build Tool | Apache Maven |
+| IDE | Apache NetBeans (recommended) |
+| Internet Connection | Required for initial Maven dependency downloads |
+
+JavaFX dependencies are managed automatically through the Maven configuration file (`pom.xml`).
+
+A separate JavaFX SDK installation is not required when running the application through Maven.
+
 
 # 3. Plan
 Because I am working on this project independently, I am managing and implementing all the design and interface development. I plan to complete this project in four different steps.
