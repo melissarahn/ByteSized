@@ -14,14 +14,26 @@ ByteSized is a Java-based desktop wellness application designed to simplify heal
 ### Motivation & Vision
 My primary motivation for developing ByteSized comes from my academic background. My first degree is in dietetics, and I am currently working on my second degree in computer science. 
 
-During my time working in the field of nutrition, I saw how traditional nutrition tracking tools often do more harm than good, leading into obsessive calorie counting, mental overwhelm, and abandoned health goals. The real key to long-term health isn’t about obsessing over mirco/macro nutrients rather than building sustainable daily habits. 
+During my time working in the field of nutrition, I saw how traditional nutrition tracking tools often do more harm than good, leading to obsessive calorie counting, mental overwhelm, and abandoned health goals. The key to long-term wellness is building sustainable daily habits rather than obsessing over nutritional numbers.
 
-ByteSized combines my background in dietetics with my passion for computer science to create an approachable wellness companion that shifts the focus manageable, "byte-sized" routines.
+ByteSized combines my background in dietetics with my passion for computer science to create an approachable wellness companion that shifts the focus toward manageable, "byte-sized" routines.
 
 ### Description
 ByteSized provides a centralized desktop wellness dashboard that incorporates personalized user profiles, daily affirmations, hydration tracking, exercise tracking, allergen checking, and nutritional tracking. 
 
 The application was developed independently using Java, JavaFX, and object-oriented programming principles. 
+
+# 2. Application Features
+ByteSized provides the following wellness tracking features:
+
+- **Personalized User Profiles:** Standard User, Athlete, and Medical Diet profiles.
+- **Daily Affirmations:** Positive reinforcement to encourage sustainable wellness habits.
+- **Hydration Tracking:** Records daily water intake and displays progress toward a hydration goal.
+- **Exercise Tracking:** Records physical activity duration and displays progress toward a daily exercise goal.
+- **Allergen Checker:** Compares entered food items against the user's listed allergens for Medical Diet profiles.
+- **Nutrition Tracking:** Records meals and calculates daily totals for calories, protein, carbohydrates, and fat.
+- **Daily Reset:** Clears daily wellness tracking information while maintaining the active user profile during the application session.
+- **Input Validation:** Rejects invalid entries and provides feedback through the dashboard. 
 
 # 2. UML Diagram
 <img width="845" height="569" alt="Screenshot 2026-10-01 at 11 35 51 PM" src="https://github.com/user-attachments/assets/9df8cb53-4580-4a23-bc45-33bf0cbd0fa4" />
