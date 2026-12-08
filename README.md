@@ -172,12 +172,21 @@ Potential improvements for future versions of ByteSized include:
 - Automated unit testing
 - Mobile application development
 
-# 3. Plan
-Because I am working on this project independently, I am managing and implementing all the design and interface development. I plan to complete this project in four different steps.
+# 11. Author
 
-1. **Core Data** Developing the foundation of the UserProfile, along with the subclasses(StandardUser, AthleteUser, MedicalUSer). Develop the daily affirmations.  
-2. **Data Processing** Construct the RecipeNode framework. Develop calculations for total calories and macros.
-3. **JavaFX** Develop the desktop application.
-4. **Final Touches** Test running and tweaking.
+**Melissa Rahn**
+MelBee Tech
+Oakland University
+CSI 2300 | Fall 2026
+
+ByteSized was independently designed, developed, tested, and documented by Melissa Rahn as a semester project for CSI 2300.
+
+[GitHub Profile](https://github.com/melissarahn)
+
+---
+
+*Building healthy habits, one byte at a time.*
+
+**ByteSized | MelBee Tech | 2026**
 
 
