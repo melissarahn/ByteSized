@@ -1,12 +1,12 @@
 # ByteSized
 # 1. Project Overview
-**Project Name** ByteSized
-**Team Name** MelBee Tech
-**Team Member** Melissa Rahn
-**Course** CSI 2300
-**University** Oakland University
-**Semester** Fall 2026
-**Project Status** Completed
+**Project Name:** ByteSized
+**Team Name:** MelBee Tech
+**Team Member:** Melissa Rahn
+**Course:** CSI 2300
+**University:** Oakland University
+**Semester:** Fall 2026
+**Project Status:** Completed
 
 ### Project Overview
 ByteSized is a Java-based desktop wellness application designed to simplify healthy living through manageable daily habits, personalized wellness tracking, and positive reinforcement. 
@@ -33,7 +33,19 @@ ByteSized provides the following wellness tracking features:
 - **Allergen Checker:** Compares entered food items against the user's listed allergens for Medical Diet profiles.
 - **Nutrition Tracking:** Records meals and calculates daily totals for calories, protein, carbohydrates, and fat.
 - **Daily Reset:** Clears daily wellness tracking information while maintaining the active user profile during the application session.
-- **Input Validation:** Rejects invalid entries and provides feedback through the dashboard. 
+- **Input Validation:** Rejects invalid entries and provides feedback through the dashboard.
+
+# 3. Technologies Used
+ByteSized was developed using the following tools and technologies:
+
+| Technology | Purpose |
+| --- | --- |
+| Java | Core programming language and application logic |
+| JavaFX 21.0.9 | Graphical user interface development |
+| Apache NetBeans | Integrated development environment (IDE) |
+| Apache Maven | Dependency management and project build automation |
+| GitHub | Version control and project documentation |
+| Mermaid | UML class diagram and JavaFX scene graph creation | 
 
 # 2. UML Diagram
 <img width="845" height="569" alt="Screenshot 2026-10-01 at 11 35 51 PM" src="https://github.com/user-attachments/assets/9df8cb53-4580-4a23-bc45-33bf0cbd0fa4" />
