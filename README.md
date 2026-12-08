@@ -74,6 +74,26 @@ The diagram demonstrates inheritance, abstraction, aggregation, and recursive re
 
 <img width="8097" height="8192" alt="ByteSized - Final UML Class Diagram-2026-12-07-023242" src="https://github.com/user-attachments/assets/6b14ce1f-73fc-4024-9602-441f37352e34" />
 
+# 6. JavaFX Scene Graph
+The JavaFX scene graph illustrates the hierarchical structure of the ByteSized graphical user interface.
+
+The application uses a primary Stage, a Scene, and a root VBox layout to organize the dashboard into functional sections.
+
+These sections include:
+- User Profile Setup
+- Welcome Header
+- Daily Affirmations
+- Hydration Tracking
+- Exercise Tracking
+- Allergen Checker
+- Nutrition Tracking
+- Global Actions
+
+The scene graph demonstrates how JavaFX layout containers and interface controls work together to create an organized and interactive wellness dashboard.
+
+<img width="8192" height="1317" alt="ByteSized - Final JavaFX Scene Graph-2026-12-07-024141" src="https://github.com/user-attachments/assets/ba213dd1-0fb0-419f-9629-c85a62615aa6" />
+
+
 # 3. Plan
 Because I am working on this project independently, I am managing and implementing all the design and interface development. I plan to complete this project in four different steps.
 
