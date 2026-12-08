@@ -48,7 +48,7 @@ ByteSized was developed using the following tools and technologies:
 | Mermaid | UML class diagram and JavaFX scene graph creation | 
 
 # 4. Object-Oriented Programming Concepts
-ByteSized demonstrates the practical application of programing concepts covered in CSI 2300.
+ByteSized demonstrates the practical application of programming concepts covered in CSI 2300.
 
 ### Object-Oriented Programming
 
@@ -67,8 +67,12 @@ ByteSized demonstrates the practical application of programing concepts covered 
 - **Collections:** Organizing wellness habits and nutritional entries.
 - **Event Handling:** Responding to JavaFX button actions and user interactions. 
 
-# 2. UML Diagram
-<img width="845" height="569" alt="Screenshot 2026-10-01 at 11 35 51 PM" src="https://github.com/user-attachments/assets/9df8cb53-4580-4a23-bc45-33bf0cbd0fa4" />
+# 5. UML Class Diagram
+The UML diagram illustrates the final object-oriented architecture of ByteSized, including its classes, attributes, methods, and relationships.
+
+The diagram demonstrates inheritance, abstraction, aggregation, and recursive relationships within the application.
+
+<img width="8097" height="8192" alt="ByteSized - Final UML Class Diagram-2026-12-07-023242" src="https://github.com/user-attachments/assets/6b14ce1f-73fc-4024-9602-441f37352e34" />
 
 # 3. Plan
 Because I am working on this project independently, I am managing and implementing all the design and interface development. I plan to complete this project in four different steps.
