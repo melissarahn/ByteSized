@@ -150,8 +150,27 @@ ByteSized includes two comprehensive manuals that provide guidance for both user
 | --- | --- |
 | [User Manual](docs/ByteSized-User-Manual.pdf) | Provides installation instructions, application navigation, and step-by-step guidance for using each wellness tracking feature. |
 | [Implementation Manual](docs/ByteSized-Implementation-Manual.pdf) | Provides technical documentation covering system architecture, class descriptions, object-oriented programming concepts, JavaFX implementation, input validation, and application testing. |
-   
 
+# 10. Known Limitations
+ByteSized was developed as a functional desktop wellness application within the scope of the CSI 2300 semester project.
+
+### Current Limitations
+- **Temporary Data Storage:** User profiles and wellness tracking data are stored in memory and are not retained after the application closes.
+- **Manual Data Entry:** Users must manually enter exercise, food, and nutritional information.
+- **Fixed Wellness Goals:** Hydration and exercise goals are predefined.
+- **Allergen Checking:** The application uses text-based comparisons and cannot guarantee food safety.
+- **Historical Tracking:** The application does not maintain long-term wellness records.
+- **Desktop Application:** ByteSized does not currently support mobile devices.
+
+### Future Development
+Potential improvements for future versions of ByteSized include:
+- Persistent data storage
+- Customizable wellness goals
+- Historical wellness tracking and progress reports
+- Integration with nutritional databases
+- Expanded ingredient and allergen information
+- Automated unit testing
+- Mobile application development
 
 # 3. Plan
 Because I am working on this project independently, I am managing and implementing all the design and interface development. I plan to complete this project in four different steps.
