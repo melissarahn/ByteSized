@@ -109,6 +109,41 @@ JavaFX dependencies are managed automatically through the Maven configuration fi
 
 A separate JavaFX SDK installation is not required when running the application through Maven.
 
+# 8. Installation and Running the Application
+
+### Downloading ByteSized
+
+1. Navigate to the ByteSized GitHub repository.
+2. Select the green **Code** button.
+3. Select **Download ZIP**.
+4. Extract the downloaded ZIP file to your computer.
+
+### Option 1: Running with Apache NetBeans (Recommended)
+1. Open Apache NetBeans.
+2. Select **File > Open Project**.
+3. Navigate to the extracted ByteSized Maven project folder containing `pom.xml`.
+4. Open the project.
+5. Right-click the project and select **Clean and Build**.
+6. Right-click the project and select **Run**.
+7. The ByteSized wellness dashboard will launch.
+
+### Option 2: Running with Maven
+1. Open a terminal or command prompt.
+2. Navigate to the ByteSized project directory containing `pom.xml`.
+3. Execute the following command:
+
+```bash
+mvn clean javafx:run
+```
+
+Maven will download any required dependencies, compile the project, and launch the application.
+
+### Using ByteSized
+Once the application launches, users can configure their profile, view daily affirmations, track hydration and exercise, check listed allergens, and log nutritional information.
+
+Detailed instruction for each feature are provided in the ByteSized User Manual.
+   
+
 
 # 3. Plan
 Because I am working on this project independently, I am managing and implementing all the design and interface development. I plan to complete this project in four different steps.
