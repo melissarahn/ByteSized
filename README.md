@@ -47,6 +47,26 @@ ByteSized was developed using the following tools and technologies:
 | GitHub | Version control and project documentation |
 | Mermaid | UML class diagram and JavaFX scene graph creation | 
 
+# 4. Object-Oriented Programming Concepts
+ByteSized demonstrates the practical application of programing concepts covered in CSI 2300.
+
+### Object-Oriented Programming
+
+- **Encapsulation:** Private class attributes and public methods manage access to application data.
+- **Abstraction:** The `UserProfile` and `Habit` abstract classes define shared structures and behaviors.
+- **Inheritance:** Specialized user profile and wellness habit classes extend their respective parent classes.
+- **Polymorphism:** Subclasses provide specialized implementations of `getRestrictions()` and `calculateProgress()`.
+
+### Additional Programming Concepts
+
+- **Conditional Statements:** Input validation, profile selection, and allergen checking.
+- **Loops:** Processing collections and evaluating allergen information.
+- **Arrays:** Storing affirmation statements and allergen lists.
+- **Strings:** Managing user information, food names, and personalized messages.
+- **Recursion:** Calculating nutritional totals through the `RecipeNode` class.
+- **Collections:** Organizing wellness habits and nutritional entries.
+- **Event Handling:** Responding to JavaFX button actions and user interactions. 
+
 # 2. UML Diagram
 <img width="845" height="569" alt="Screenshot 2026-10-01 at 11 35 51 PM" src="https://github.com/user-attachments/assets/9df8cb53-4580-4a23-bc45-33bf0cbd0fa4" />
 
