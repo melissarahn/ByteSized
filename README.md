@@ -141,7 +141,15 @@ Maven will download any required dependencies, compile the project, and launch t
 ### Using ByteSized
 Once the application launches, users can configure their profile, view daily affirmations, track hydration and exercise, check listed allergens, and log nutritional information.
 
-Detailed instruction for each feature are provided in the ByteSized User Manual.
+Detailed instructions for each feature are provided in the ByteSized User Manual.
+
+# 9. Project Documentation
+ByteSized includes two comprehensive manuals that provide guidance for both users and developers.
+
+| Document | Description |
+| --- | --- |
+| [User Manual](docs/ByteSized-User-Manual.pdf) | Provides installation instructions, application navigation, and step-by-step guidance for using each wellness tracking feature. |
+| [Implementation Manual](docs/ByteSized-Implementation-Manual.pdf) | Provides technical documentation covering system architecture, class descriptions, object-oriented programming concepts, JavaFX implementation, input validation, and application testing. |
    
 
 
