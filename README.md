@@ -144,12 +144,23 @@ Once the application launches, users can configure their profile, view daily aff
 Detailed instructions for each feature are provided in the ByteSized User Manual.
 
 # 9. Project Documentation
-ByteSized includes two comprehensive manuals that provide guidance for both users and developers.
+ByteSized includes two comprehensive manuals and a final project presentation.
+
+### Project Manuals
 
 | Document | Description |
 | --- | --- |
 | [User Manual](docs/ByteSized-User-Manual.pdf) | Provides installation instructions, application navigation, and step-by-step guidance for using each wellness tracking feature. |
 | [Implementation Manual](docs/ByteSized-Implementation-Manual.pdf) | Provides technical documentation covering system architecture, class descriptions, object-oriented programming concepts, JavaFX implementation, input validation, and application testing. |
+
+### Final Project Presentation
+
+The final presentation provides an overview of the project's motivation, application features, UML class diagram, object-oriented programming concepts, JavaFX implementation, and lessons learned.
+
+| Format | File |
+| --- | --- |
+| PowerPoint | [ByteSized Final Presentation (.pptx)](presentation/ByteSized-Final.pptx) |
+| PDF | [ByteSized Final Presentation (.pdf)](presentation/ByteSized-Final.pdf) |
 
 # 10. Known Limitations
 ByteSized was developed as a functional desktop wellness application within the scope of the CSI 2300 semester project.
